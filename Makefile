@@ -12,11 +12,13 @@ example:
 	mkdir -p example/build
 	cd example && $(LATEX) -o build example.tex
 
-# Zip for Overleaf: class, blank template, and docs. The sample article stays out.
+# Overleaf source archive, including architecture and generated number macros.
 dist: 
 	rm -rf dist
 	mkdir -p dist/misis-article
-	cp misisarticle.cls article.tex ai_declaration.tex README.md LICENSE dist/misis-article/
+	cp misisarticle.cls article.tex architecture.tex README.md LICENSE dist/misis-article/
+	mkdir -p dist/misis-article/generated
+	cp generated/results_macros.tex dist/misis-article/generated/
 	cd dist && zip -r misis-article.zip misis-article
 	rm -rf dist/misis-article
 

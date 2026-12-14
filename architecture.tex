@@ -1,0 +1,29 @@
+% Схема переходов реализованного графа; построена средствами TikZ.
+\begin{figure*}[t]
+\centering
+\begin{tikzpicture}[
+  box/.style={draw,rounded corners=2pt,align=center,text width=2.55cm,minimum height=0.9cm,font=\small},
+  link/.style={-Stealth,thick},
+  lab/.style={font=\footnotesize,fill=white,inner sep=2pt,align=center}]
+  \node[box] (input) at (1.4,0) {Вопрос $q$,\\время $\tau$};
+  \node[box] (plan) at (4.6,0) {Планировщик\\стратегия, запросы};
+  \node[box] (search) at (7.8,0) {Поиск\\новые фрагменты};
+  \node[box] (suff) at (11,0) {Достаточность\\покрытие частей};
+  \node[box] (gen) at (11,-2.25) {Генератор\\ответ по контексту};
+  \node[box] (critic) at (7.8,-2.25) {Критик\\проверка опоры};
+  \node[box] (answer) at (4.6,-2.25) {Ответ, исправление\\или воздержание};
+  \node[box] (refuse) at (14.2,-2.25) {Отказ по бюджету\\непокрытые части};
+  \draw[link] (input) -- (plan);
+  \draw[link] (plan) -- (search);
+  \draw[link] (search) -- (suff);
+  \draw[link] (suff) -- node[lab,right] {$\hat S(E_t)=1$} (gen);
+  \draw[link] (gen) -- (critic);
+  \draw[link] (critic) -- (answer);
+  \draw[link] (suff.north) -- (11,1.35) -- node[lab,above] {$\hat S(E_t)=0,\quad t<B$: поиск для непокрытых частей} (4.6,1.35) -- (plan.north);
+  \draw[link] (suff.east) -- (14.2,0) -- node[lab,right] {$\hat S(E_t)=0$\\$t=B$} (refuse.north);
+  \node[draw,dashed,rounded corners=2pt,align=center,text width=13.8cm,font=\small,inner sep=6pt] at (7.8,-3.85)
+    {Общее состояние: части вопроса, история запросов, просмотренные фрагменты,\\накопленный контекст, оценки покрытия и номер раунда. Используется узлами графа.};
+\end{tikzpicture}
+\caption{Архитектура агентного RAG-конвейера. Сплошные стрелки задают переходы управления. Для распознанного отказа генератора и служебной строки \texttt{invalid question} критик пропускает проверку. Технические исключения обрабатываются исполнителем отдельно от отказа по бюджету.}
+\label{fig:architecture}
+\end{figure*}

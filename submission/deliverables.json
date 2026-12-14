@@ -1,0 +1,16 @@
+[
+  {
+    "file": "crag-reproducibility.zip",
+    "sha256": "2b8e20a6dedb8f5a800f36a697e95e8ec923ac616d201fe0679dd0ba54c293cd",
+    "files": 124
+  },
+  {
+    "file": "article-source.zip",
+    "sha256": "0dc530717dd7fb1bffd40c9791a09e0ea997422131d69b9255858e43895f02d7",
+    "files": 7
+  },
+  {
+    "file": "article.pdf",
+    "sha256": "d934d1042686e2f58154f1a6215af49b138950aa9638d74bb40b750472b7166e"
+  }
+]
