@@ -1,4 +1,4 @@
-% Сгенерировано scripts/results_to_tex.py 2026-12-14. Руками не править.
+% Сгенерировано scripts/results_to_tex.py 2026-12-15. Руками не править.
 % Использование: \res{набор}{система}{метрика}, например \res{techqa}{agentic}{recall@10}
 \providecommand{\res}[3]{\ifcsname res@#1@#2@#3\endcsname\csname res@#1@#2@#3\endcsname\else\textbf{??\detokenize{#1/#2/#3}}\fi}
 % crag/agentic: прогонов 1 (2026-11-19_crag_agentic_000943)
@@ -80,12 +80,14 @@
 \expandafter\def\csname res@crag@agentic-vs-baseline@accuracy_diff.ci_high\endcsname{0,098}
 \expandafter\def\csname res@crag@agentic-vs-baseline@accuracy_diff.ci_low\endcsname{0,030}
 \expandafter\def\csname res@crag@agentic-vs-baseline@b_iterations_median_simple\endcsname{1}
+\expandafter\def\csname res@crag@agentic-vs-baseline@crag_score_change_pct\endcsname{39,4}
 \expandafter\def\csname res@crag@agentic-vs-baseline@crag_score_diff\endcsname{0,082}
 \expandafter\def\csname res@crag@agentic-vs-baseline@crag_score_diff.ci_high\endcsname{0,138}
 \expandafter\def\csname res@crag@agentic-vs-baseline@crag_score_diff.ci_low\endcsname{0,024}
 \expandafter\def\csname res@crag@agentic-vs-baseline@hallucination_diff\endcsname{-0,018}
 \expandafter\def\csname res@crag@agentic-vs-baseline@hallucination_diff.ci_high\endcsname{0,016}
 \expandafter\def\csname res@crag@agentic-vs-baseline@hallucination_diff.ci_low\endcsname{-0,052}
+\expandafter\def\csname res@crag@agentic-vs-baseline@latency_s_change_pct\endcsname{867,9}
 \expandafter\def\csname res@crag@agentic-vs-baseline@n_paired\endcsname{500}
 % crag/agentic_no_critic: прогонов 1 (2026-12-05_crag_agentic_no_critic_203253)
 \expandafter\def\csname res@crag@agentic_no_critic@recall@10\endcsname{0,306}
@@ -391,7 +393,7 @@
 \expandafter\def\csname res@crag_analysis@agentic-vs-agentic_no_critic@over_abstention_answerable_diff\endcsname{0,008}
 \expandafter\def\csname res@crag_analysis@agentic-vs-agentic_no_critic@over_abstention_answerable_diff.ci_high\endcsname{0,042}
 \expandafter\def\csname res@crag_analysis@agentic-vs-agentic_no_critic@over_abstention_answerable_diff.ci_low\endcsname{-0,027}
-\expandafter\def\csname res@crag_analysis@agentic-vs-agentic_no_critic@tokens_ratio\endcsname{1}
+\expandafter\def\csname res@crag_analysis@agentic-vs-agentic_no_critic@tokens_ratio\endcsname{1,02}
 % crag_analysis/agentic-vs-agentic_no_memory: прогонов 1 (2026-12-05_crag_agentic_no_memory_212337__2026-11-19_crag_agentic_000943__supplement)
 \expandafter\def\csname res@crag_analysis@agentic-vs-agentic_no_memory@abstain_recall_unanswerable_diff\endcsname{0,014}
 \expandafter\def\csname res@crag_analysis@agentic-vs-agentic_no_memory@abstain_recall_unanswerable_diff.ci_high\endcsname{0,086}
@@ -421,7 +423,7 @@
 \expandafter\def\csname res@crag_analysis@agentic-vs-agentic_no_memory@over_abstention_answerable_diff\endcsname{0,062}
 \expandafter\def\csname res@crag_analysis@agentic-vs-agentic_no_memory@over_abstention_answerable_diff.ci_high\endcsname{0,097}
 \expandafter\def\csname res@crag_analysis@agentic-vs-agentic_no_memory@over_abstention_answerable_diff.ci_low\endcsname{0,031}
-\expandafter\def\csname res@crag_analysis@agentic-vs-agentic_no_memory@tokens_ratio\endcsname{1}
+\expandafter\def\csname res@crag_analysis@agentic-vs-agentic_no_memory@tokens_ratio\endcsname{0,93}
 % crag_analysis/agentic-vs-agentic_no_planner: прогонов 1 (2026-12-05_crag_agentic_no_planner_193103__2026-11-19_crag_agentic_000943__supplement)
 \expandafter\def\csname res@crag_analysis@agentic-vs-agentic_no_planner@abstain_recall_unanswerable_diff\endcsname{0,000}
 \expandafter\def\csname res@crag_analysis@agentic-vs-agentic_no_planner@abstain_recall_unanswerable_diff.ci_high\endcsname{0,086}
@@ -451,7 +453,7 @@
 \expandafter\def\csname res@crag_analysis@agentic-vs-agentic_no_planner@over_abstention_answerable_diff\endcsname{0,027}
 \expandafter\def\csname res@crag_analysis@agentic-vs-agentic_no_planner@over_abstention_answerable_diff.ci_high\endcsname{0,062}
 \expandafter\def\csname res@crag_analysis@agentic-vs-agentic_no_planner@over_abstention_answerable_diff.ci_low\endcsname{-0,008}
-\expandafter\def\csname res@crag_analysis@agentic-vs-agentic_no_planner@tokens_ratio\endcsname{1}
+\expandafter\def\csname res@crag_analysis@agentic-vs-agentic_no_planner@tokens_ratio\endcsname{1,16}
 % crag_analysis/agentic-vs-agentic_no_sufficiency: прогонов 1 (2026-12-05_crag_agentic_no_sufficiency_201055__2026-11-19_crag_agentic_000943__supplement)
 \expandafter\def\csname res@crag_analysis@agentic-vs-agentic_no_sufficiency@abstain_recall_unanswerable_diff\endcsname{-0,014}
 \expandafter\def\csname res@crag_analysis@agentic-vs-agentic_no_sufficiency@abstain_recall_unanswerable_diff.ci_high\endcsname{0,057}
@@ -481,7 +483,7 @@
 \expandafter\def\csname res@crag_analysis@agentic-vs-agentic_no_sufficiency@over_abstention_answerable_diff\endcsname{-0,031}
 \expandafter\def\csname res@crag_analysis@agentic-vs-agentic_no_sufficiency@over_abstention_answerable_diff.ci_high\endcsname{0,008}
 \expandafter\def\csname res@crag_analysis@agentic-vs-agentic_no_sufficiency@over_abstention_answerable_diff.ci_low\endcsname{-0,073}
-\expandafter\def\csname res@crag_analysis@agentic-vs-agentic_no_sufficiency@tokens_ratio\endcsname{3}
+\expandafter\def\csname res@crag_analysis@agentic-vs-agentic_no_sufficiency@tokens_ratio\endcsname{2,86}
 % crag_analysis/agentic-vs-baseline: прогонов 1 (2026-11-18_crag_baseline_232824__2026-11-19_crag_agentic_000943__supplement)
 \expandafter\def\csname res@crag_analysis@agentic-vs-baseline@abstain_recall_unanswerable_diff\endcsname{-0,029}
 \expandafter\def\csname res@crag_analysis@agentic-vs-baseline@abstain_recall_unanswerable_diff.ci_high\endcsname{0,071}
@@ -511,7 +513,7 @@
 \expandafter\def\csname res@crag_analysis@agentic-vs-baseline@over_abstention_answerable_diff\endcsname{-0,050}
 \expandafter\def\csname res@crag_analysis@agentic-vs-baseline@over_abstention_answerable_diff.ci_high\endcsname{-0,004}
 \expandafter\def\csname res@crag_analysis@agentic-vs-baseline@over_abstention_answerable_diff.ci_low\endcsname{-0,097}
-\expandafter\def\csname res@crag_analysis@agentic-vs-baseline@tokens_ratio\endcsname{7}
+\expandafter\def\csname res@crag_analysis@agentic-vs-baseline@tokens_ratio\endcsname{7,13}
 % crag_analysis/agentic_no_critic: прогонов 1 (2026-12-05_crag_agentic_no_critic_203253__supplement)
 \expandafter\def\csname res@crag_analysis@agentic_no_critic@abstention_correctness\endcsname{0,754}
 \expandafter\def\csname res@crag_analysis@agentic_no_critic@abstain_recall_unanswerable\endcsname{0,571}
@@ -1158,8 +1160,8 @@
 \expandafter\def\csname res@crag_analysis@baseline_repeat-vs-baseline@abstention_correctness_diff\endcsname{0,018}
 \expandafter\def\csname res@crag_analysis@baseline_repeat-vs-baseline@abstention_correctness_diff.ci_high\endcsname{0,040}
 \expandafter\def\csname res@crag_analysis@baseline_repeat-vs-baseline@abstention_correctness_diff.ci_low\endcsname{0,000}
-\expandafter\def\csname res@crag_analysis@baseline_repeat-vs-baseline@cost_ratio\endcsname{0,364}
-\expandafter\def\csname res@crag_analysis@baseline_repeat-vs-baseline@latency_ratio\endcsname{0,888}
+\expandafter\def\csname res@crag_analysis@baseline_repeat-vs-baseline@cost_ratio\endcsname{0,36}
+\expandafter\def\csname res@crag_analysis@baseline_repeat-vs-baseline@latency_ratio\endcsname{0,89}
 \expandafter\def\csname res@crag_analysis@baseline_repeat-vs-baseline@n_abstain_recall_unanswerable\endcsname{70}
 \expandafter\def\csname res@crag_analysis@baseline_repeat-vs-baseline@n_abstention_correctness\endcsname{329}
 \expandafter\def\csname res@crag_analysis@baseline_repeat-vs-baseline@n_over_abstention_answerable\endcsname{259}
@@ -1180,7 +1182,7 @@
 \expandafter\def\csname res@crag_analysis@baseline_repeat-vs-baseline@over_abstention_answerable_diff\endcsname{-0,015}
 \expandafter\def\csname res@crag_analysis@baseline_repeat-vs-baseline@over_abstention_answerable_diff.ci_high\endcsname{0,008}
 \expandafter\def\csname res@crag_analysis@baseline_repeat-vs-baseline@over_abstention_answerable_diff.ci_low\endcsname{-0,039}
-\expandafter\def\csname res@crag_analysis@baseline_repeat-vs-baseline@tokens_ratio\endcsname{1}
+\expandafter\def\csname res@crag_analysis@baseline_repeat-vs-baseline@tokens_ratio\endcsname{1,01}
 % crag_dev/agentic: прогонов 1 (2026-11-18_crag_dev_agentic_224756)
 \expandafter\def\csname res@crag_dev@agentic@recall@10\endcsname{0,294}
 \expandafter\def\csname res@crag_dev@agentic@precision@10\endcsname{0,236}

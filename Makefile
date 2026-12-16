@@ -16,7 +16,7 @@ example:
 dist: 
 	rm -rf dist
 	mkdir -p dist/misis-article
-	cp misisarticle.cls article.tex architecture.tex README.md LICENSE dist/misis-article/
+	cp misisarticle.cls article.tex architecture.tex architecture.pdf README.md LICENSE dist/misis-article/
 	mkdir -p dist/misis-article/generated
 	cp generated/results_macros.tex dist/misis-article/generated/
 	cd dist && zip -r misis-article.zip misis-article
