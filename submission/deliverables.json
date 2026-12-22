@@ -1,16 +1,16 @@
 [
   {
     "file": "crag-reproducibility.zip",
-    "sha256": "2b8e20a6dedb8f5a800f36a697e95e8ec923ac616d201fe0679dd0ba54c293cd",
-    "files": 124
+    "sha256": "fee7658e8872e3a18149f691dcbaebab9845b46d603c35e72753f5662366f6f1",
+    "files": 160
   },
   {
     "file": "article-source.zip",
-    "sha256": "4af170783fe99274ac1d344f5fa6ccfa5a9676f07a86e9c6552a3c232a89f6b0",
+    "sha256": "fd8d0d874e82dacf29e300670666d527f13215d08fd3b0d89b2c2e3dab6f5da5",
     "files": 8
   },
   {
     "file": "article.pdf",
-    "sha256": "8eab0e2bcfc2528733e9149f95c220d8ed3788e330b92bcadfddef713a80a5f6"
+    "sha256": "0dee8a3288a7dd5c2965343d1e043879c173bcca7444eeb4127ae98c71928a3b"
   }
 ]
