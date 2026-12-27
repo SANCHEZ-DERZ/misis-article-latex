@@ -6,11 +6,11 @@
   },
   {
     "file": "article-source.zip",
-    "sha256": "fd8d0d874e82dacf29e300670666d527f13215d08fd3b0d89b2c2e3dab6f5da5",
+    "sha256": "e4ed03d2ccb1760cc480e55f61ad119e830c4d121fa0ab4c82d937a8069f9e60",
     "files": 8
   },
   {
     "file": "article.pdf",
-    "sha256": "0dee8a3288a7dd5c2965343d1e043879c173bcca7444eeb4127ae98c71928a3b"
+    "sha256": "59a46a9b5e675cb613c796440d3e428b380e1a8b3e96cc449225a7e0a3d0f85f"
   }
 ]
